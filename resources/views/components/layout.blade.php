@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ $title }} | Nagi CRM</title>
     <link rel="icon" href="/mark.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/app.css">
-    <script defer src="/app.js"></script>
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body @guest class="guest" @endguest>
 @auth
